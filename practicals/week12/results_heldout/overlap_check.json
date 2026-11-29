@@ -1,0 +1,96 @@
+{
+ "set sizes": {
+  "training": 247,
+  "held-out validation": 62,
+  "Practical 7 images": 48,
+  "instructor's unlabelled validation": 188
+ },
+ "held-out validation ~ training": {
+  "identical files": 5,
+  "examples": [
+   [
+    "prov_Ps a total count RAW.png",
+    "prov_Ps a 2 total count Raw.png"
+   ],
+   [
+    "prov_WIN_20240422_11_56_33_Pro.jpg",
+    "cvat_WIN_20240422_11_56_33_Pro.jpg"
+   ],
+   [
+    "prov_WIN_20240422_12_10_56_Pro.jpg",
+    "cvat_WIN_20240422_12_10_56_Pro.jpg"
+   ],
+   [
+    "prov_WIN_20240422_12_22_31_Pro.jpg",
+    "cvat_WIN_20240422_12_22_31_Pro.jpg"
+   ]
+  ]
+ },
+ "Practical 7 images ~ training": {
+  "identical files": 21,
+  "examples": [
+   [
+    "w7val_00000_728.jpg",
+    "prov_728.jpg"
+   ],
+   [
+    "w7val_00000_Legionella_3_Raw_Pic.png",
+    "cvat_Legionella 3 Raw Pic.png"
+   ],
+   [
+    "w7val_00001_Ps_a_2_total_count_Raw.png",
+    "prov_Ps a 2 total count Raw.png"
+   ],
+   [
+    "w7val_00013_Ps_a_2_total_count_Raw.png",
+    "prov_Ps a 2 total count Raw.png"
+   ]
+  ]
+ },
+ "Practical 7 images ~ held-out validation": {
+  "identical files": 9,
+  "examples": [
+   [
+    "w7val_00001_Ps_a_2_total_count_Raw.png",
+    "prov_Ps a total count RAW.png"
+   ],
+   [
+    "w7val_00013_Ps_a_2_total_count_Raw.png",
+    "prov_Ps a total count RAW.png"
+   ],
+   [
+    "w7val_00004_5_open.jpg",
+    "prov_5 open.jpg"
+   ],
+   [
+    "w7val_00005_E_c_1_RAW.png",
+    "prov_E c 1 RAW.png"
+   ]
+  ]
+ },
+ "instructor's unlabelled validation ~ training": {
+  "identical files": 13,
+  "examples": [
+   [
+    "712.jpg",
+    "cvat_712.jpg"
+   ],
+   [
+    "Legionella 3 Raw Pic.png",
+    "cvat_Legionella 3 Raw Pic.png"
+   ],
+   [
+    "Plate 1 with cfu count, dark.jpg",
+    "cvat_Plate 1 with cfu count, dark.jpg"
+   ],
+   [
+    "WIN_20240318_11_37_58_Pro.jpg",
+    "prov_Plate 2 with cfu count, dark.jpg"
+   ]
+  ]
+ },
+ "instructor's unlabelled validation ~ held-out validation": {
+  "identical files": 0,
+  "examples": []
+ }
+}

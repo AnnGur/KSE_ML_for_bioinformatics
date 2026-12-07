@@ -1,0 +1,18 @@
+{
+ "cpsam/plate": 58.0,
+ "cpsam/confocal": 26.3,
+ "cpsam/cells16": 115.1,
+ "cpsam/organoid": 118.0,
+ "microsam/plate": 82.4,
+ "microsam/confocal": 9.8,
+ "microsam/cells16": 43.0,
+ "microsam/organoid": 20.2,
+ "sam/plate": 40.1,
+ "sam/confocal": 37.0,
+ "sam/cells16": 61.8,
+ "sam/organoid": 77.9,
+ "stardist/plate": 1.2,
+ "stardist/confocal": 1.3,
+ "stardist/cells16": 9.7,
+ "stardist/organoid": 2.5
+}

@@ -1,0 +1,66 @@
+{
+  "source_checkpoint": "/Users/anna_gurina/Desktop/KSE_ML_for_bioinformatics/practicals/week12/runs/yolo11n_224_heldout/weights/best.pt",
+  "calibration_images": 57,
+  "imgsz": 224,
+  "conversion": "int8",
+  "output_layout": "split_boxes_scores",
+  "score_output_scale_factor": 255.0,
+  "nms_in_model": false,
+  "classes": {
+    "0": "colony"
+  },
+  "tflite_path": "/Users/anna_gurina/w14_student_output/best_int8_split_224.tflite",
+  "tflite_size_bytes": 2917440,
+  "header_path": "/Users/anna_gurina/w14_student_output/best_int8_split_224_model.h",
+  "header_size_bytes": 18234196,
+  "tensor_report": {
+    "input_shapes": [
+      [
+        1,
+        224,
+        224,
+        3
+      ]
+    ],
+    "output_shapes": [
+      [
+        1,
+        4,
+        1029
+      ],
+      [
+        1,
+        1,
+        1029
+      ]
+    ],
+    "input_types": [
+      "<class 'numpy.int8'>"
+    ],
+    "output_types": [
+      "<class 'numpy.int8'>"
+    ],
+    "input_quantization": [
+      {
+        "scale": 0.003921568859368563,
+        "zero_point": -128
+      }
+    ],
+    "output_quantization": [
+      {
+        "scale": 1.9205511808395386,
+        "zero_point": -123
+      },
+      {
+        "scale": 0.9021160006523132,
+        "zero_point": -128
+      }
+    ],
+    "output_count": 2,
+    "all_tensor_types": {
+      "<class 'numpy.int8'>": 445,
+      "<class 'numpy.int32'>": 121
+    },
+    "input_output_are_int8": true
+  }
+}
